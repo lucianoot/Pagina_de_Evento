@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.CadastroEvento"
+             BackgroundColor="{StaticResource Gray100}"
+             NavigationPage.HasNavigationBar="False">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label Text="Cadastro de Evento"
+               FontSize="35"
+               FontFamily="Kalam"
+               TextColor="{StaticResource Primary}"
+               HorizontalTextAlignment="Center"/>
+
+        <Entry x:Name="txt_nome"
+               Placeholder="Nome do evento" />
+
+        <Entry x:Name="txt_local"
+               Placeholder="Local do evento" />
+
+        <Entry x:Name="txt_participantes"
+               Placeholder="Número de participantes"
+               Keyboard="Numeric"/>
+
+        <Entry x:Name="txt_custo"
+               Placeholder="Custo por participante"
+               Keyboard="Numeric"/>
+
+        <HorizontalStackLayout>
+            <Label Text="Data início:" VerticalOptions="Center"/>
+            <DatePicker x:Name="dt_inicio" Format="dd/MM/yyyy"/>
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout>
+            <Label Text="Data término:" VerticalOptions="Center"/>
+            <DatePicker x:Name="dt_fim" Format="dd/MM/yyyy"/>
+        </HorizontalStackLayout>
+
+        <Button Text="Cadastrar Evento"
+                Clicked="Button_Clicked"
+                BackgroundColor="{StaticResource Primary}"
+                TextColor="White"/>
+
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.ResumoEvento"
+             BackgroundColor="{StaticResource Gray100}"
+             NavigationPage.HasNavigationBar="False">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label Text="{Binding Nome}"
+               FontFamily="Kalam"
+               FontSize="40"
+               TextColor="{StaticResource Primary}"
+               HorizontalTextAlignment="Center"/>
+
+        <Frame>
+            <VerticalStackLayout Spacing="5">
+
+                <Label Text="Local:"/>
+                <Label Text="{Binding Local}" TextColor="{StaticResource Primary}" />
+
+                <Label Text="Participantes:"/>
+                <Label Text="{Binding Participantes}" TextColor="{StaticResource Primary}" />
+
+                <Label Text="Custo por participante:"/>
+                <Label Text="{Binding CustoPorParticipante, StringFormat='R$ {0:F2}'}"
+                       TextColor="{StaticResource Primary}" />
+
+                <Label Text="Duração:"/>
+                <Label Text="{Binding Duracao, StringFormat='{0} dias'}"
+                       TextColor="{StaticResource Primary}" />
+
+                <Label Text="Data de início:"/>
+                <Label Text="{Binding DataInicio, StringFormat='{0:dd/MM/yyyy}'}"
+                       TextColor="{StaticResource Primary}" />
+
+                <Label Text="Data de término:"/>
+                <Label Text="{Binding DataFim, StringFormat='{0:dd/MM/yyyy}'}"
+                       TextColor="{StaticResource Primary}" />
+
+                <Label Text="Custo total:"/>
+                <Label Text="{Binding CustoTotal, StringFormat='R$ {0:F2}'}"
+                       TextColor="{StaticResource Primary}" />
+
+            </VerticalStackLayout>
+        </Frame>
+
+        <Button Text="Voltar"
+                Clicked="Button_Clicked"
+                BackgroundColor="{StaticResource Primary}"
+                TextColor="White"/>
+    </VerticalStackLayout>
+
+</ContentPage>
